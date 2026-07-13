@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QRify | Premium QR Generator</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="card">
+
+            <i class="fa-solid fa-qrcode logo"></i>
+
+            <h1>QRify</h1>
+
+            <p>Create beautiful QR Codes instantly</p>
+
+            <input
+                type="text"
+                id="qrText"
+                placeholder="Enter text or URL">
+
+            <div class="buttons">
+
+                <button class="generate" onclick="generateQR()">
+                    <i class="fa-solid fa-bolt"></i>
+                    Generate
+                </button>
+
+                <button class="copy" onclick="copyText()">
+                    <i class="fa-solid fa-copy"></i>
+                    Copy
+                </button>
+
+                <button class="clear" onclick="clearQR()">
+                    <i class="fa-solid fa-trash"></i>
+                    Clear
+                </button>
+
+            </div>
+
+            <div id="loader" class="loader">
+                <div class="spinner"></div>
+                <span>Generating...</span>
+            </div>
+
+            <div id="imgBox">
+
+                <img id="qrImage">
+
+            </div>
+
+            <a
+                id="downloadBtn"
+                download="QRCode.png">
+
+                <i class="fa-solid fa-download"></i>
+
+                Download QR
+
+            </a>
+
+        </div>
+
+    </div>
+
+    <div id="toast">
+        QR Generated Successfully!
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
